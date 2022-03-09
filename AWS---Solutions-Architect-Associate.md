@@ -13,8 +13,8 @@
 
 ### Summary
 
-✅ **A Region** is a physical location in the world that consists of two or more Availability Zones (AZ)
+#### ✅ **A Region** is a physical location in the world that consists of two or more Availability Zones (AZ)
 
-✅ **An AZ** is one or more discrete data centers - each with redundant power, networking, and connectivity - housed in separate facilities.
+#### ✅ **An AZ** is one or more discrete data centers - each with redundant power, networking, and connectivity - housed in separate facilities.
 
-✅ **Edge Locations** are endpoints that AWS uses for caching content. Typically consists of CloudFront, Amazon's CDN.
+#### ✅ **Edge Locations** are endpoints that AWS uses for caching content. Typically consists of CloudFront, Amazon's CDN.
